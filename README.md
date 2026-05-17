@@ -57,16 +57,6 @@ The objective of this project is to build a predictive model that can estimate h
 
 ---
 
-## 📷 Sample Visualizations
-
-### House Price Distribution
-(Add image here)
-
-### Correlation Heatmap
-(Add image here)
-
----
-
 ## ✅ Conclusion
 The Linear Regression model successfully predicts housing prices with reasonable accuracy. Features like median income and location significantly affect house prices.
 
